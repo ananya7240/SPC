@@ -1,0 +1,48 @@
+PRACTICAL 4
+============================================================
+Subject : Structured Programming Concepts (26CSE0105)
+Course  : B.E. (CSE), Sem 2 - Chitkara University, Punjab
+File    : Practical_4.c
+
+AIM
+---
+Write a C program to take user input of name, age, and marks in three
+subjects. Print the details in a formatted way.
+
+CONCEPTS USED
+-------------
+  - Variables and Data Types (char array, int, float)
+  - scanf() and printf()
+  - Format specifiers (%s, %d, %f)
+  - Formatted output (field width and precision)
+  - Arithmetic Operators
+
+PROCEDURE
+---------
+1. Open a C compiler/IDE (GCC / Code::Blocks) and create a new file named Practical_4.c.
+2. Write the program (see Practical_4.c) with the required header files and main() function.
+3. Declare the variables / functions needed and write the logic for the given problem statement.
+4. Save the file, then compile it:  gcc Practical_4.c -o Practical_4
+5. Fix any syntax errors reported by the compiler and compile again.
+6. Run the program:  ./Practical_4   (Windows: Practical_4.exe)
+7. Enter the input values asked by the program and verify the output.
+
+SAMPLE INPUT
+------------
+Aman
+19
+78 85 91
+
+SAMPLE OUTPUT
+-------------
+Enter your name: Enter your age: Enter marks in three subjects: 
+----- Student Details -----
+Name: Aman
+Age: 19
+Marks: 78.00, 85.00, 91.00
+Total: 254.00
+Average: 84.67
+
+RESULT
+------
+The program was compiled and executed successfully and the output was verified.

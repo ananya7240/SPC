@@ -1,0 +1,44 @@
+PRACTICAL 20
+============================================================
+Subject : Structured Programming Concepts (26CSE0105)
+Course  : B.E. (CSE), Sem 2 - Chitkara University, Punjab
+File    : Practical_20.c
+
+AIM
+---
+Write user-defined functions for (a) calculating factorial, (b) checking prime
+number, and (c) swapping two numbers.
+
+CONCEPTS USED
+-------------
+  - User-defined Functions
+  - Function Declaration, Definition and Calling
+  - Function with return value (factorial, isPrime)
+  - Pointers and Call by Reference (swap)
+  - Input and Output Function
+
+PROCEDURE
+---------
+1. Open a C compiler/IDE (GCC / Code::Blocks) and create a new file named Practical_20.c.
+2. Write the program (see Practical_20.c) with the required header files and main() function.
+3. Declare the variables / functions needed and write the logic for the given problem statement.
+4. Save the file, then compile it:  gcc Practical_20.c -o Practical_20
+5. Fix any syntax errors reported by the compiler and compile again.
+6. Run the program:  ./Practical_20   (Windows: Practical_20.exe)
+7. Enter the input values asked by the program and verify the output.
+
+SAMPLE INPUT
+------------
+5
+7
+10 20
+
+SAMPLE OUTPUT
+-------------
+(a) Enter a non-negative integer: 5! = 120
+(b) Enter a number: 7 is prime.
+(c) Enter two numbers: After swapping: a = 20, b = 10
+
+RESULT
+------
+The program was compiled and executed successfully and the output was verified.

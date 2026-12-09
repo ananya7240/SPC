@@ -1,0 +1,39 @@
+PRACTICAL 19
+============================================================
+Subject : Structured Programming Concepts (26CSE0105)
+Course  : B.E. (CSE), Sem 2 - Chitkara University, Punjab
+File    : Practical_19.c
+
+AIM
+---
+Write a program to display prime numbers between intervals using a function.
+
+CONCEPTS USED
+-------------
+  - User-defined Functions
+  - Function with return value (isPrime)
+  - for loop and Conditional Statements
+  - Prime numbers
+  - Input and Output Function
+
+PROCEDURE
+---------
+1. Open a C compiler/IDE (GCC / Code::Blocks) and create a new file named Practical_19.c.
+2. Write the program (see Practical_19.c) with the required header files and main() function.
+3. Declare the variables / functions needed and write the logic for the given problem statement.
+4. Save the file, then compile it:  gcc Practical_19.c -o Practical_19
+5. Fix any syntax errors reported by the compiler and compile again.
+6. Run the program:  ./Practical_19   (Windows: Practical_19.exe)
+7. Enter the input values asked by the program and verify the output.
+
+SAMPLE INPUT
+------------
+10 30
+
+SAMPLE OUTPUT
+-------------
+Enter starting and ending values: Prime numbers: 11 13 17 19 23 29
+
+RESULT
+------
+The program was compiled and executed successfully and the output was verified.

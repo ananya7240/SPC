@@ -1,0 +1,39 @@
+PRACTICAL 14
+============================================================
+Subject : Structured Programming Concepts (26CSE0105)
+Course  : B.E. (CSE), Sem 2 - Chitkara University, Punjab
+File    : Practical_14.c
+
+AIM
+---
+Write a program to generate the Fibonacci series.
+
+CONCEPTS USED
+-------------
+  - For Loop
+  - Variables and Data Types
+  - Arithmetic Operations
+  - Loop Control Statement
+  - Input and Output Functions
+
+PROCEDURE
+---------
+1. Open a C compiler/IDE (GCC / Code::Blocks) and create a new file named Practical_14.c.
+2. Write the program (see Practical_14.c) with the required header files and main() function.
+3. Declare the variables / functions needed and write the logic for the given problem statement.
+4. Save the file, then compile it:  gcc Practical_14.c -o Practical_14
+5. Fix any syntax errors reported by the compiler and compile again.
+6. Run the program:  ./Practical_14   (Windows: Practical_14.exe)
+7. Enter the input values asked by the program and verify the output.
+
+SAMPLE INPUT
+------------
+10
+
+SAMPLE OUTPUT
+-------------
+How many terms? 0 1 1 2 3 5 8 13 21 34
+
+RESULT
+------
+The program was compiled and executed successfully and the output was verified.

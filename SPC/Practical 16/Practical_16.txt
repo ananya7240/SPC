@@ -1,0 +1,52 @@
+PRACTICAL 16
+============================================================
+Subject : Structured Programming Concepts (26CSE0105)
+Course  : B.E. (CSE), Sem 2 - Chitkara University, Punjab
+File    : Practical_16.c
+
+AIM
+---
+Write a program to print the following patterns: (a) right-angled triangle of
+stars, (b) right-aligned (pyramid-style) triangle of stars.
+
+CONCEPTS USED
+-------------
+  - Nested Loops
+  - For Loop
+  - Pattern Printing
+  - Input and Output Functions
+  - Loop Control Statements
+
+PROCEDURE
+---------
+1. Open a C compiler/IDE (GCC / Code::Blocks) and create a new file named Practical_16.c.
+2. Write the program (see Practical_16.c) with the required header files and main() function.
+3. Declare the variables / functions needed and write the logic for the given problem statement.
+4. Save the file, then compile it:  gcc Practical_16.c -o Practical_16
+5. Fix any syntax errors reported by the compiler and compile again.
+6. Run the program:  ./Practical_16   (Windows: Practical_16.exe)
+7. Enter the input values asked by the program and verify the output.
+
+SAMPLE INPUT
+------------
+(no input required)
+
+SAMPLE OUTPUT
+-------------
+Pattern (a):
+* 
+* * 
+* * * 
+* * * * 
+* * * * * 
+
+Pattern (b):
+        * 
+      * * 
+    * * * 
+  * * * * 
+* * * * *
+
+RESULT
+------
+The program was compiled and executed successfully and the output was verified.

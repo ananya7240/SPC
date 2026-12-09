@@ -1,0 +1,45 @@
+PRACTICAL 25
+============================================================
+Subject : Structured Programming Concepts (26CSE0105)
+Course  : B.E. (CSE), Sem 2 - Chitkara University, Punjab
+File    : Practical_25.c
+
+AIM
+---
+Write a program to transpose a given matrix.
+
+CONCEPTS USED
+-------------
+  - Two Dimensional Arrays
+  - Nested Loops
+  - Matrix Transpose
+  - Variables and Data Types
+  - Input and Output Functions
+
+PROCEDURE
+---------
+1. Open a C compiler/IDE (GCC / Code::Blocks) and create a new file named Practical_25.c.
+2. Write the program (see Practical_25.c) with the required header files and main() function.
+3. Declare the variables / functions needed and write the logic for the given problem statement.
+4. Save the file, then compile it:  gcc Practical_25.c -o Practical_25
+5. Fix any syntax errors reported by the compiler and compile again.
+6. Run the program:  ./Practical_25   (Windows: Practical_25.exe)
+7. Enter the input values asked by the program and verify the output.
+
+SAMPLE INPUT
+------------
+2 3
+1 2 3
+4 5 6
+
+SAMPLE OUTPUT
+-------------
+Enter number of rows and columns: Enter matrix elements:
+Transpose of matrix is:
+1 4 
+2 5 
+3 6
+
+RESULT
+------
+The program was compiled and executed successfully and the output was verified.

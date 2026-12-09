@@ -1,0 +1,43 @@
+PRACTICAL 23
+============================================================
+Subject : Structured Programming Concepts (26CSE0105)
+Course  : B.E. (CSE), Sem 2 - Chitkara University, Punjab
+File    : Practical_23.c
+
+AIM
+---
+Given an array of integers, write a program to find all the duplicates in the
+array.
+
+CONCEPTS USED
+-------------
+  - One Dimensional Array
+  - Nested Loop
+  - Searching and comparing elements
+  - Break and continue statements
+  - Conditional Statements
+
+PROCEDURE
+---------
+1. Open a C compiler/IDE (GCC / Code::Blocks) and create a new file named Practical_23.c.
+2. Write the program (see Practical_23.c) with the required header files and main() function.
+3. Declare the variables / functions needed and write the logic for the given problem statement.
+4. Save the file, then compile it:  gcc Practical_23.c -o Practical_23
+5. Fix any syntax errors reported by the compiler and compile again.
+6. Run the program:  ./Practical_23   (Windows: Practical_23.exe)
+7. Enter the input values asked by the program and verify the output.
+
+SAMPLE INPUT
+------------
+7
+1 2 3 2 4 5 1
+
+SAMPLE OUTPUT
+-------------
+Enter the size of array: Enter array elements:
+Duplicate elements are:
+1 2
+
+RESULT
+------
+The program was compiled and executed successfully and the output was verified.

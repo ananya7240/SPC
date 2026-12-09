@@ -1,0 +1,39 @@
+PRACTICAL 11
+============================================================
+Subject : Structured Programming Concepts (26CSE0105)
+Course  : B.E. (CSE), Sem 2 - Chitkara University, Punjab
+File    : Practical_11.c
+
+AIM
+---
+Write a program using while loop to print the sum of first n natural numbers.
+
+CONCEPTS USED
+-------------
+  - While Loop
+  - Variables and Data Types
+  - Arithmetic Operators
+  - Loop Control Statement
+  - Input and Output Functions.
+
+PROCEDURE
+---------
+1. Open a C compiler/IDE (GCC / Code::Blocks) and create a new file named Practical_11.c.
+2. Write the program (see Practical_11.c) with the required header files and main() function.
+3. Declare the variables / functions needed and write the logic for the given problem statement.
+4. Save the file, then compile it:  gcc Practical_11.c -o Practical_11
+5. Fix any syntax errors reported by the compiler and compile again.
+6. Run the program:  ./Practical_11   (Windows: Practical_11.exe)
+7. Enter the input values asked by the program and verify the output.
+
+SAMPLE INPUT
+------------
+10
+
+SAMPLE OUTPUT
+-------------
+Enter a number: Sum of first 10 natural numbers = 55
+
+RESULT
+------
+The program was compiled and executed successfully and the output was verified.

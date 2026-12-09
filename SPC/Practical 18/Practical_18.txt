@@ -1,0 +1,45 @@
+PRACTICAL 18
+============================================================
+Subject : Structured Programming Concepts (26CSE0105)
+Course  : B.E. (CSE), Sem 2 - Chitkara University, Punjab
+File    : Practical_18.c
+
+AIM
+---
+Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even
+numbers till N, (c) use break/continue/goto in a loop.
+
+CONCEPTS USED
+-------------
+  - for loop
+  - Fibonacci series logic
+  - Modulus and Arithmetic Operators
+  - break, continue and goto statements
+  - Labels
+  - Input and Output Function
+
+PROCEDURE
+---------
+1. Open a C compiler/IDE (GCC / Code::Blocks) and create a new file named Practical_18.c.
+2. Write the program (see Practical_18.c) with the required header files and main() function.
+3. Declare the variables / functions needed and write the logic for the given problem statement.
+4. Save the file, then compile it:  gcc Practical_18.c -o Practical_18
+5. Fix any syntax errors reported by the compiler and compile again.
+6. Run the program:  ./Practical_18   (Windows: Practical_18.exe)
+7. Enter the input values asked by the program and verify the output.
+
+SAMPLE INPUT
+------------
+20
+
+SAMPLE OUTPUT
+-------------
+(a) First 10 Fibonacci numbers: 0 1 1 2 3 5 8 13 21 34 
+(b) Enter N: Sum of even numbers up to 20 = 110
+(c) break example: 1 2 3 4 
+continue example: 1 2 4 5 
+goto example: 1 2 3 4 5
+
+RESULT
+------
+The program was compiled and executed successfully and the output was verified.

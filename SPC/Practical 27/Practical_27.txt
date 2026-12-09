@@ -1,0 +1,41 @@
+PRACTICAL 27
+============================================================
+Subject : Structured Programming Concepts (26CSE0105)
+Course  : B.E. (CSE), Sem 2 - Chitkara University, Punjab
+File    : Practical_27.c
+
+AIM
+---
+Write a C program to add two distances in inch & feet using the concept of
+structures.
+
+CONCEPTS USED
+-------------
+  - Structures
+  - Variables and Data Types
+  - Arithmetic Operations
+  - Conditional Statements
+  - Input and Output Functions
+
+PROCEDURE
+---------
+1. Open a C compiler/IDE (GCC / Code::Blocks) and create a new file named Practical_27.c.
+2. Write the program (see Practical_27.c) with the required header files and main() function.
+3. Declare the variables / functions needed and write the logic for the given problem statement.
+4. Save the file, then compile it:  gcc Practical_27.c -o Practical_27
+5. Fix any syntax errors reported by the compiler and compile again.
+6. Run the program:  ./Practical_27   (Windows: Practical_27.exe)
+7. Enter the input values asked by the program and verify the output.
+
+SAMPLE INPUT
+------------
+5 8
+3 7
+
+SAMPLE OUTPUT
+-------------
+Enter first distance (feet inches): Enter second distance (feet inches): Sum = 9 feet 3 inches
+
+RESULT
+------
+The program was compiled and executed successfully and the output was verified.

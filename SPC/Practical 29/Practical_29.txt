@@ -1,0 +1,81 @@
+PRACTICAL 29
+============================================================
+Subject : Structured Programming Concepts (26CSE0105)
+Course  : B.E. (CSE), Sem 2 - Chitkara University, Punjab
+File    : Practical_29.c
+
+AIM
+---
+Write a program in C to store the information of five employees using both
+concepts i.e. array of structure and array within structure.
+
+CONCEPTS USED
+-------------
+  - Structures
+  - Array of Structures
+  - Array within Structure (salary[3])
+  - Character Arrays inside Structure
+  - Loops
+  - Input and Output Functions
+
+PROCEDURE
+---------
+1. Open a C compiler/IDE (GCC / Code::Blocks) and create a new file named Practical_29.c.
+2. Write the program (see Practical_29.c) with the required header files and main() function.
+3. Declare the variables / functions needed and write the logic for the given problem statement.
+4. Save the file, then compile it:  gcc Practical_29.c -o Practical_29
+5. Fix any syntax errors reported by the compiler and compile again.
+6. Run the program:  ./Practical_29   (Windows: Practical_29.exe)
+7. Enter the input values asked by the program and verify the output.
+
+SAMPLE INPUT
+------------
+1 Amit 10000 11000 12000
+2 Neha 20000 21000 22000
+3 Ravi 15000 15500 16000
+4 Sita 18000 18500 19000
+5 Karan 25000 26000 27000
+
+SAMPLE OUTPUT
+-------------
+
+Enter employee ID and name: Enter salary for month 1: Enter salary for month 2: Enter salary for month 3: 
+Enter employee ID and name: Enter salary for month 1: Enter salary for month 2: Enter salary for month 3: 
+Enter employee ID and name: Enter salary for month 1: Enter salary for month 2: Enter salary for month 3: 
+Enter employee ID and name: Enter salary for month 1: Enter salary for month 2: Enter salary for month 3: 
+Enter employee ID and name: Enter salary for month 1: Enter salary for month 2: Enter salary for month 3: 
+Employee Details
+
+ID: 1
+Name: Amit
+Month 1 salary: 10000.00
+Month 2 salary: 11000.00
+Month 3 salary: 12000.00
+
+ID: 2
+Name: Neha
+Month 1 salary: 20000.00
+Month 2 salary: 21000.00
+Month 3 salary: 22000.00
+
+ID: 3
+Name: Ravi
+Month 1 salary: 15000.00
+Month 2 salary: 15500.00
+Month 3 salary: 16000.00
+
+ID: 4
+Name: Sita
+Month 1 salary: 18000.00
+Month 2 salary: 18500.00
+Month 3 salary: 19000.00
+
+ID: 5
+Name: Karan
+Month 1 salary: 25000.00
+Month 2 salary: 26000.00
+Month 3 salary: 27000.00
+
+RESULT
+------
+The program was compiled and executed successfully and the output was verified.

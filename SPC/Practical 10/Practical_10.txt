@@ -1,0 +1,41 @@
+PRACTICAL 10
+============================================================
+Subject : Structured Programming Concepts (26CSE0105)
+Course  : B.E. (CSE), Sem 2 - Chitkara University, Punjab
+File    : Practical_10.c
+
+AIM
+---
+Create a program that calculates grades based on marks using if-else and else
+if ladder. Implement a switch-case for displaying grade remarks
+
+CONCEPTS USED
+-------------
+  - if-else and else-if ladder
+  - switch-case statement
+  - Relational and Logical Operators
+  - Character data type
+  - Input and Output Function
+
+PROCEDURE
+---------
+1. Open a C compiler/IDE (GCC / Code::Blocks) and create a new file named Practical_10.c.
+2. Write the program (see Practical_10.c) with the required header files and main() function.
+3. Declare the variables / functions needed and write the logic for the given problem statement.
+4. Save the file, then compile it:  gcc Practical_10.c -o Practical_10
+5. Fix any syntax errors reported by the compiler and compile again.
+6. Run the program:  ./Practical_10   (Windows: Practical_10.exe)
+7. Enter the input values asked by the program and verify the output.
+
+SAMPLE INPUT
+------------
+85
+
+SAMPLE OUTPUT
+-------------
+Enter marks (0-100): Grade: B
+Very good!
+
+RESULT
+------
+The program was compiled and executed successfully and the output was verified.

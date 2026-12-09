@@ -1,0 +1,60 @@
+PRACTICAL 22
+============================================================
+Subject : Structured Programming Concepts (26CSE0105)
+Course  : B.E. (CSE), Sem 2 - Chitkara University, Punjab
+File    : Practical_22.c
+
+AIM
+---
+Create a program to store marks of students in an array, calculate total,
+average, and find highest/lowest marks. Also implement a 2D array for matrix
+addition.
+
+CONCEPTS USED
+-------------
+  - One Dimensional Array
+  - Two Dimensional Array
+  - Nested Loops
+  - Finding highest and lowest values
+  - Type casting (average)
+  - Input and Output Functions
+
+PROCEDURE
+---------
+1. Open a C compiler/IDE (GCC / Code::Blocks) and create a new file named Practical_22.c.
+2. Write the program (see Practical_22.c) with the required header files and main() function.
+3. Declare the variables / functions needed and write the logic for the given problem statement.
+4. Save the file, then compile it:  gcc Practical_22.c -o Practical_22
+5. Fix any syntax errors reported by the compiler and compile again.
+6. Run the program:  ./Practical_22   (Windows: Practical_22.exe)
+7. Enter the input values asked by the program and verify the output.
+
+SAMPLE INPUT
+------------
+5
+78
+92
+65
+88
+71
+1 2 3 4
+5 6 7 8
+
+SAMPLE OUTPUT
+-------------
+Enter number of students: Enter marks of 5 students:
+Student 1: Student 2: Student 3: Student 4: Student 5: 
+Total marks   = 394
+Average marks = 78.80
+Highest marks = 92
+Lowest marks  = 65
+
+Enter 4 elements of first 2x2 matrix:
+Enter 4 elements of second 2x2 matrix:
+Sum matrix:
+6 8 
+10 12
+
+RESULT
+------
+The program was compiled and executed successfully and the output was verified.

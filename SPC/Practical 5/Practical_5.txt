@@ -1,0 +1,43 @@
+PRACTICAL 5
+============================================================
+Subject : Structured Programming Concepts (26CSE0105)
+Course  : B.E. (CSE), Sem 2 - Chitkara University, Punjab
+File    : Practical_5.c
+
+AIM
+---
+Declare variables of different types (int, float, char) and print them. Assign
+values to them and experiment with naming conventions and scope.
+
+CONCEPTS USED
+-------------
+  - Variables and Data Types (int, float, char)
+  - Local and Global variables
+  - Block scope of a variable
+  - printf() and format specifiers
+
+PROCEDURE
+---------
+1. Open a C compiler/IDE (GCC / Code::Blocks) and create a new file named Practical_5.c.
+2. Write the program (see Practical_5.c) with the required header files and main() function.
+3. Declare the variables / functions needed and write the logic for the given problem statement.
+4. Save the file, then compile it:  gcc Practical_5.c -o Practical_5
+5. Fix any syntax errors reported by the compiler and compile again.
+6. Run the program:  ./Practical_5   (Windows: Practical_5.exe)
+7. Enter the input values asked by the program and verify the output.
+
+SAMPLE INPUT
+------------
+(no input required)
+
+SAMPLE OUTPUT
+-------------
+Age = 18
+Percentage = 87.5
+Grade = A
+PI = 3.14
+Global value = 100
+
+RESULT
+------
+The program was compiled and executed successfully and the output was verified.

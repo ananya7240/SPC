@@ -1,0 +1,51 @@
+PRACTICAL 21
+============================================================
+Subject : Structured Programming Concepts (26CSE0105)
+Course  : B.E. (CSE), Sem 2 - Chitkara University, Punjab
+File    : Practical_21.c
+
+AIM
+---
+Experiment with auto, static, register, and extern variables.
+
+CONCEPTS USED
+-------------
+  - Storage Classes: auto, static, register, extern
+  - Variable Lifetime and Scope
+  - Local and Global Variables
+  - Functions
+  - for loop
+
+PROCEDURE
+---------
+1. Open a C compiler/IDE (GCC / Code::Blocks) and create a new file named Practical_21.c.
+2. Write the program (see Practical_21.c) with the required header files and main() function.
+3. Declare the variables / functions needed and write the logic for the given problem statement.
+4. Save the file, then compile it:  gcc Practical_21.c -o Practical_21
+5. Fix any syntax errors reported by the compiler and compile again.
+6. Run the program:  ./Practical_21   (Windows: Practical_21.exe)
+7. Enter the input values asked by the program and verify the output.
+
+SAMPLE INPUT
+------------
+(no input required)
+
+SAMPLE OUTPUT
+-------------
+--- Call 1 ---
+auto   x = 1
+static y = 1
+extern counter = 101
+--- Call 2 ---
+auto   x = 1
+static y = 2
+extern counter = 102
+--- Call 3 ---
+auto   x = 1
+static y = 3
+extern counter = 103
+register loop total = 6
+
+RESULT
+------
+The program was compiled and executed successfully and the output was verified.

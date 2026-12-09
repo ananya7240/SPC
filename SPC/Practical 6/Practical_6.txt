@@ -1,0 +1,50 @@
+PRACTICAL 6
+============================================================
+Subject : Structured Programming Concepts (26CSE0105)
+Course  : B.E. (CSE), Sem 2 - Chitkara University, Punjab
+File    : Practical_6.c
+
+AIM
+---
+Write a program to demonstrate different data types and type modifiers. Print
+sizes using sizeof() and perform sample arithmetic operations
+
+CONCEPTS USED
+-------------
+  - Data types (char, int, float)
+  - Type modifiers (short, long, unsigned)
+  - sizeof() operator
+  - Arithmetic Operator
+
+PROCEDURE
+---------
+1. Open a C compiler/IDE (GCC / Code::Blocks) and create a new file named Practical_6.c.
+2. Write the program (see Practical_6.c) with the required header files and main() function.
+3. Declare the variables / functions needed and write the logic for the given problem statement.
+4. Save the file, then compile it:  gcc Practical_6.c -o Practical_6
+5. Fix any syntax errors reported by the compiler and compile again.
+6. Run the program:  ./Practical_6   (Windows: Practical_6.exe)
+7. Enter the input values asked by the program and verify the output.
+
+SAMPLE INPUT
+------------
+(no input required)
+
+SAMPLE OUTPUT
+-------------
+int size = 4 bytes
+float size = 4 bytes
+char size = 1 byte
+short int size = 2 bytes
+long int size = 8 bytes
+unsigned int size = 4 bytes
+Addition = 13
+Subtraction = 7
+Multiplication = 30
+Integer division = 3
+Remainder = 1
+Float division = 3.33
+
+RESULT
+------
+The program was compiled and executed successfully and the output was verified.

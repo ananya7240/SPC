@@ -1,0 +1,106 @@
+PRACTICAL 30
+============================================================
+Subject : Structured Programming Concepts (26CSE0105)
+Course  : B.E. (CSE), Sem 2 - Chitkara University, Punjab
+File    : Practical_30.c
+
+AIM
+---
+Write a menu driven C program to show the use of inbuilt string functions like
+strlen, strcat, strcpy, strcmp, strrev etc.
+
+CONCEPTS USED
+-------------
+  - Strings
+  - String Handling Functions
+  - Menu Driven Program
+  - Switch Case Statement
+  - Header File <string.h>
+  - Input and Output Functions
+
+PROCEDURE
+---------
+1. Open a C compiler/IDE (GCC / Code::Blocks) and create a new file named Practical_30.c.
+2. Write the program (see Practical_30.c) with the required header files and main() function.
+3. Declare the variables / functions needed and write the logic for the given problem statement.
+4. Save the file, then compile it:  gcc Practical_30.c -o Practical_30
+5. Fix any syntax errors reported by the compiler and compile again.
+6. Run the program:  ./Practical_30   (Windows: Practical_30.exe)
+7. Enter the input values asked by the program and verify the output.
+
+SAMPLE INPUT
+------------
+1
+hello
+2
+foo
+bar
+3
+world
+4
+apple
+banana
+5
+stressed
+0
+
+SAMPLE OUTPUT
+-------------
+
+--- STRING FUNCTIONS ---
+1. strlen
+2. strcat
+3. strcpy
+4. strcmp
+5. strrev (user-defined)
+0. Exit
+Enter choice: Enter a string: Length = 5
+
+--- STRING FUNCTIONS ---
+1. strlen
+2. strcat
+3. strcpy
+4. strcmp
+5. strrev (user-defined)
+0. Exit
+Enter choice: Enter first string: Enter second string: After concatenation: foobar
+
+--- STRING FUNCTIONS ---
+1. strlen
+2. strcat
+3. strcpy
+4. strcmp
+5. strrev (user-defined)
+0. Exit
+Enter choice: Enter a string: Copied string: world
+
+--- STRING FUNCTIONS ---
+1. strlen
+2. strcat
+3. strcpy
+4. strcmp
+5. strrev (user-defined)
+0. Exit
+Enter choice: Enter first string: Enter second string: First string comes before second.
+
+--- STRING FUNCTIONS ---
+1. strlen
+2. strcat
+3. strcpy
+4. strcmp
+5. strrev (user-defined)
+0. Exit
+Enter choice: Enter a string: Reversed string: desserts
+
+--- STRING FUNCTIONS ---
+1. strlen
+2. strcat
+3. strcpy
+4. strcmp
+5. strrev (user-defined)
+0. Exit
+Enter choice: Exiting...
+
+RESULT
+------
+The program was compiled and executed successfully and the output was verified.

@@ -1,0 +1,45 @@
+PRACTICAL 9
+============================================================
+Subject : Structured Programming Concepts (26CSE0105)
+Course  : B.E. (CSE), Sem 2 - Chitkara University, Punjab
+File    : Practical_9.c
+
+AIM
+---
+Write a program to evaluate each of the following equations. (i) V = u + at.
+(ii) S = ut+1/2at2 (iii) T=2*a+√b+9c (iv) H=√b2+p2
+
+CONCEPTS USED
+-------------
+  - Arithmetic Operators
+  - Mathematical Expressions
+  - Variables and Data Types
+  - sqrt() Function
+  - Function Input and Output Functions
+  - Header Files and <math.h>
+
+PROCEDURE
+---------
+1. Open a C compiler/IDE (GCC / Code::Blocks) and create a new file named Practical_9.c.
+2. Write the program (see Practical_9.c) with the required header files and main() function.
+3. Declare the variables / functions needed and write the logic for the given problem statement.
+4. Save the file, then compile it:  gcc Practical_9.c -o Practical_9 -lm
+5. Fix any syntax errors reported by the compiler and compile again.
+6. Run the program:  ./Practical_9   (Windows: Practical_9.exe)
+7. Enter the input values asked by the program and verify the output.
+
+SAMPLE INPUT
+------------
+10 2 5
+16 3 4
+
+SAMPLE OUTPUT
+-------------
+Enter u, a and t: Enter b, c and p: v = 20.00
+s = 75.00
+T = 35.00
+H = 16.49
+
+RESULT
+------
+The program was compiled and executed successfully and the output was verified.

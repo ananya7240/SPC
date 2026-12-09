@@ -1,0 +1,41 @@
+PRACTICAL 8
+============================================================
+Subject : Structured Programming Concepts (26CSE0105)
+Course  : B.E. (CSE), Sem 2 - Chitkara University, Punjab
+File    : Practical_8.c
+
+AIM
+---
+Write a program using ternary operator to find the maximum of three numbers
+.Perform type casting between int ,float and char types.
+
+CONCEPTS USED
+-------------
+  - Variables and Data Types
+  - Input and Output Functions
+  - Type Casting (int, float, char)
+
+PROCEDURE
+---------
+1. Open a C compiler/IDE (GCC / Code::Blocks) and create a new file named Practical_8.c.
+2. Write the program (see Practical_8.c) with the required header files and main() function.
+3. Declare the variables / functions needed and write the logic for the given problem statement.
+4. Save the file, then compile it:  gcc Practical_8.c -o Practical_8
+5. Fix any syntax errors reported by the compiler and compile again.
+6. Run the program:  ./Practical_8   (Windows: Practical_8.exe)
+7. Enter the input values asked by the program and verify the output.
+
+SAMPLE INPUT
+------------
+12 45 30
+
+SAMPLE OUTPUT
+-------------
+Enter three integers: Maximum = 45
+Integer to float = 7.00
+Float to integer = 2
+Character code of A = 65
+
+RESULT
+------
+The program was compiled and executed successfully and the output was verified.

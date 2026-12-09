@@ -1,0 +1,45 @@
+PRACTICAL 17
+============================================================
+Subject : Structured Programming Concepts (26CSE0105)
+Course  : B.E. (CSE), Sem 2 - Chitkara University, Punjab
+File    : Practical_17.c
+
+AIM
+---
+Write a program to print a 6 x 6 multiplication-table pattern (rows 1 2 3 4 5
+6 / 2 4 6 8 10 12 / ... / 6 12 18 24 30 36).
+
+CONCEPTS USED
+-------------
+  - Nested Loops
+  - Multiplication Operation
+  - For Loop
+  - Pattern Printing
+  - Input and Output Function
+
+PROCEDURE
+---------
+1. Open a C compiler/IDE (GCC / Code::Blocks) and create a new file named Practical_17.c.
+2. Write the program (see Practical_17.c) with the required header files and main() function.
+3. Declare the variables / functions needed and write the logic for the given problem statement.
+4. Save the file, then compile it:  gcc Practical_17.c -o Practical_17
+5. Fix any syntax errors reported by the compiler and compile again.
+6. Run the program:  ./Practical_17   (Windows: Practical_17.exe)
+7. Enter the input values asked by the program and verify the output.
+
+SAMPLE INPUT
+------------
+(no input required)
+
+SAMPLE OUTPUT
+-------------
+1   2   3   4   5   6   
+2   4   6   8   10  12  
+3   6   9   12  15  18  
+4   8   12  16  20  24  
+5   10  15  20  25  30  
+6   12  18  24  30  36
+
+RESULT
+------
+The program was compiled and executed successfully and the output was verified.

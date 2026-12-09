@@ -1,0 +1,41 @@
+PRACTICAL 2
+============================================================
+Subject : Structured Programming Concepts (26CSE0105)
+Course  : B.E. (CSE), Sem 2 - Chitkara University, Punjab
+File    : Practical_2.c
+
+AIM
+---
+Write a simple C program to print "Hello, C!" on the screen. Include comments,
+experiment with main() function and basic syntax. Compile and run the program.
+
+CONCEPTS USED
+-------------
+  - Basic syntax and structure of a C program
+  - main() function
+  - Single-line (//) and multi-line (/* */) comments
+  - printf() function and escape sequence (\n)
+  - Header file (stdio.h)
+
+PROCEDURE
+---------
+1. Open a C compiler/IDE (GCC / Code::Blocks) and create a new file named Practical_2.c.
+2. Write the program (see Practical_2.c) with the required header files and main() function.
+3. Declare the variables / functions needed and write the logic for the given problem statement.
+4. Save the file, then compile it:  gcc Practical_2.c -o Practical_2
+5. Fix any syntax errors reported by the compiler and compile again.
+6. Run the program:  ./Practical_2   (Windows: Practical_2.exe)
+7. Enter the input values asked by the program and verify the output.
+
+SAMPLE INPUT
+------------
+(no input required)
+
+SAMPLE OUTPUT
+-------------
+Hello, C!
+Welcome to Structured Programming Concepts.
+
+RESULT
+------
+The program was compiled and executed successfully and the output was verified.
